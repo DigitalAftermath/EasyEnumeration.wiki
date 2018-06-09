@@ -17,6 +17,7 @@ A few reasons:
 
 **What is the suggested workflow?**
 
+
 ![](https://github.com/DigitalAftermath/EasyEnumeration/blob/master/SpartaWorkflow.png?raw=true)
 
 The workflow is easy:
@@ -30,6 +31,8 @@ In the provided workflow provided, you will see that I use nmap to conduct paral
 3. Nmap is used to double check the results of Sparta to ensure everything is true.
 
 Sparta allows for the importing of nmap scans, so if you want to skip Sparta scanning hosts, just conduct the scanning via Zenmap/Nmap and import the results.
+
+Make sure you save Sparta results to a folder structure that makes sense for you. I really like utilizing once instance of Sparta to scan one host, so at any given time I will have multiple tabs of Sparta open just to keep things "isolated". All of this is up to how you like to manage your workspace, there is no "correct" way.
 
 **Sparta .conf Script**
 
