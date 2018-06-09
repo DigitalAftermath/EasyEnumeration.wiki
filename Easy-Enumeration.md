@@ -9,10 +9,15 @@ Simple, go navigate to /usr/share/Sparta and edit the contents of sparta.conf to
 First, I'm not reinventing the wheel, so [read the fucking manual](http://sparta.secforce.com/documentation/).
 
 **Why should I use Sparta?**
+
 A few reasons:
 * Sparta provides an enumeration framework that can save valuable time via a point, click, shoot strategy instead of CLI bashing.
 * Sparta uses a phased approach to port scanning, allowing for the rapid identificaiton of common ports while scanning all 65,535 ports.
 * Sparta can be customized for your particular needs and does not require in-depth scripting/programming knowledge.
+
+**What is the suggested workflow?**
+
+
 
 **Sparta .conf Script**
 
