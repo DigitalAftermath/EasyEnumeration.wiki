@@ -24,7 +24,7 @@ The workflow is straight forward:
 
 _launch sparta -> save file -> add hosts -> enumerate specific services_
 
-In the provided workflow provided, you will see that I use nmap to conduct parallel scanning. This is done for a few reasons:
+In the workflow provided, you will see that nmap is used to conduct parallel scanning. This is done for a few reasons:
 
 1. Sparta uses a phased approach to scanning.
 2. Nmap can be utilized to conduct a more granular approach to scanning (if needed).
