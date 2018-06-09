@@ -17,7 +17,19 @@ A few reasons:
 
 **What is the suggested workflow?**
 
+![](https://github.com/DigitalAftermath/EasyEnumeration/blob/master/SpartaWorkflow.png?raw=true)
 
+The workflow is easy:
+
+Boot sparta -> save file -> add hosts -> enumerate specific services.
+
+In the provided workflow provided, you will see that I use nmap to conduct parallel scanning. This is done for a few reasons:
+
+1. Sparta uses a phased approach to scanning.
+2. Nmap can be utilized to conduct a more granular approach to scanning (if needed).
+3. Nmap is used to double check the results of Sparta to ensure everything is true.
+
+Sparta allows for the importing of nmap scans, so if you want to skip Sparta scanning hosts, just conduct the scanning via Zenmap/Nmap and import the results.
 
 **Sparta .conf Script**
 
