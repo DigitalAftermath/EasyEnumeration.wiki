@@ -6,7 +6,7 @@ Simple, go navigate to /usr/share/Sparta and edit the contents of sparta.conf to
 
 **How do I use Sparta?**
 
-First, I'm not reinventing the wheel, so [read the fucking manual](http://sparta.secforce.com/documentation/).
+I'm not reinventing the wheel, so [read the fucking manual](http://sparta.secforce.com/documentation/).
 
 **Why should I use Sparta?**
 
