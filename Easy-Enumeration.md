@@ -20,9 +20,9 @@ A few reasons:
 
 ![](https://github.com/DigitalAftermath/EasyEnumeration/blob/master/SpartaWorkflow.png?raw=true)
 
-The workflow is easy:
+The workflow is straight forward:
 
-Boot sparta -> save file -> add hosts -> enumerate specific services.
+_launch sparta -> save file -> add hosts -> enumerate specific services_
 
 In the provided workflow provided, you will see that I use nmap to conduct parallel scanning. This is done for a few reasons:
 
